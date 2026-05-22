@@ -1,1 +1,1 @@
-Demo Project to learn Kubernetes
+Demo Project to learn Kubernetes on AWS EC2 using docker and EKS.
